@@ -48,6 +48,8 @@ Resultado:
 
 `Importe total a pagar: 223.7895`
 
+
+Este proyecto se ha desarrollado como práctica de refactorización y control de versiones con Git y GitHub.
 ## Autor
 
 Adam
